@@ -35,5 +35,5 @@
 
 ## Connect
 - 🌐 Portfolio: https://jade-tanuki-66797f.netlify.app
-- 💼 LinkedIn: https://www.linkedin.com/in/sohaib-mushtaq-9410b116b
+- 💼 LinkedIn: https://www.linkedin.com/in/sohaib-mushtaq-mobile-app-developer-9410b116b
 - 📧 sohaibmushtaq1335@gmail.com
